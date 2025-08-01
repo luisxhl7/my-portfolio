@@ -1,7 +1,7 @@
 export default function SkillsPage() {
   return (
     <div>
-        <p>SkillsPage</p>
+      <p>SkillsPage</p>
     </div>
   );
 }
